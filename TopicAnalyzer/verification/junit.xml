@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="ru.spbgut.topics.AnalyzerTest" tests="35" skipped="0" failures="0" errors="0" timestamp="2026-12-13T15:22:38.825Z" time="3.46">
+  <properties />
+  <testcase name="cliUsageAndFailure()" classname="ru.spbgut.topics.AnalyzerTest" time="0.646" />
+  <testcase name="phraseDoesNotDoubleCount()" classname="ru.spbgut.topics.AnalyzerTest" time="0.013" />
+  <testcase name="invalidXml()" classname="ru.spbgut.topics.AnalyzerTest" time="0.04" />
+  <testcase name="[1] medicine, Медицина" classname="ru.spbgut.topics.AnalyzerTest" time="0.026" />
+  <testcase name="[2] history, История" classname="ru.spbgut.topics.AnalyzerTest" time="0.013" />
+  <testcase name="[3] code, Программирование" classname="ru.spbgut.topics.AnalyzerTest" time="0.011" />
+  <testcase name="[4] network, Сети" classname="ru.spbgut.topics.AnalyzerTest" time="0.012" />
+  <testcase name="[5] crypto, Криптография" classname="ru.spbgut.topics.AnalyzerTest" time="0.01" />
+  <testcase name="[6] finance, Финансы" classname="ru.spbgut.topics.AnalyzerTest" time="0.011" />
+  <testcase name="concurrentReportsDoNotReplaceEachOther()" classname="ru.spbgut.topics.AnalyzerTest" time="0.021" />
+  <testcase name="[1] wrong.doc" classname="ru.spbgut.topics.AnalyzerTest" time="1.047" />
+  <testcase name="[2] wrong.docx" classname="ru.spbgut.topics.AnalyzerTest" time="0.015" />
+  <testcase name="[3] wrong.pdf" classname="ru.spbgut.topics.AnalyzerTest" time="0.012" />
+  <testcase name="reportIsStandaloneAndCannotReplace()" classname="ru.spbgut.topics.AnalyzerTest" time="0.018" />
+  <testcase name="[1] сетевой. пакет" classname="ru.spbgut.topics.AnalyzerTest" time="0.012" />
+  <testcase name="[2] сетевой&#10;пакет" classname="ru.spbgut.topics.AnalyzerTest" time="0.01" />
+  <testcase name="[3] сетевой, пакет" classname="ru.spbgut.topics.AnalyzerTest" time="0.011" />
+  <testcase name="binaryText()" classname="ru.spbgut.topics.AnalyzerTest" time="0.01" />
+  <testcase name="compareDoc()" classname="ru.spbgut.topics.AnalyzerTest" time="1.183" />
+  <testcase name="compareDocx()" classname="ru.spbgut.topics.AnalyzerTest" time="0.027" />
+  <testcase name="wordNonBreakingHyphenMatchesPlainText()" classname="ru.spbgut.topics.AnalyzerTest" time="0.031" />
+  <testcase name="[1] UTF-8" classname="ru.spbgut.topics.AnalyzerTest" time="0.006" />
+  <testcase name="[2] UTF-16LE" classname="ru.spbgut.topics.AnalyzerTest" time="0.009" />
+  <testcase name="[3] UTF-16BE" classname="ru.spbgut.topics.AnalyzerTest" time="0.008" />
+  <testcase name="tieAndZeroRows()" classname="ru.spbgut.topics.AnalyzerTest" time="0.007" />
+  <testcase name="invalidEncoding()" classname="ru.spbgut.topics.AnalyzerTest" time="0.007" />
+  <testcase name="directoryAndMissingFile()" classname="ru.spbgut.topics.AnalyzerTest" time="0.008" />
+  <testcase name="maxText()" classname="ru.spbgut.topics.AnalyzerTest" time="0.048" />
+  <testcase name="exactNotSubstring()" classname="ru.spbgut.topics.AnalyzerTest" time="0.007" />
+  <testcase name="[1] " classname="ru.spbgut.topics.AnalyzerTest" time="0.007" />
+  <testcase name="[2]    " classname="ru.spbgut.topics.AnalyzerTest" time="0.008" />
+  <testcase name="[3] Окно и дождь" classname="ru.spbgut.topics.AnalyzerTest" time="0.007" />
+  <testcase name="[4] !?." classname="ru.spbgut.topics.AnalyzerTest" time="0.007" />
+  <testcase name="unicodeAndCase()" classname="ru.spbgut.topics.AnalyzerTest" time="0.006" />
+  <testcase name="largeInput()" classname="ru.spbgut.topics.AnalyzerTest" time="0.016" />
+  <system-out />
+  <system-err>Запуск: java -jar analyzer.jar &lt;входной файл&gt; [новый отчёт.html]
+Нужен существующий обычный файл.
+WARN Анализ прерван (IOException).
+</system-err>
+</testsuite>

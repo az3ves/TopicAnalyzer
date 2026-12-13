@@ -1,0 +1,46 @@
+plugins {
+    id 'java'
+}
+
+group = 'ru.spbgut'
+version = '1.0'
+java {
+    sourceCompatibility = JavaVersion.VERSION_11
+    targetCompatibility = JavaVersion.VERSION_11
+}
+
+dependencies {
+    implementation fileTree(dir: 'lib', include: '*.jar')
+    testImplementation fileTree(dir: 'test-lib', include: '*.jar')
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 11
+}
+
+test {
+    useJUnitPlatform()
+    systemProperty 'file.encoding', 'UTF-8'
+}
+
+jar {
+    archiveFileName = 'analyzer.jar'
+    manifest {
+        attributes('Main-Class': 'ru.spbgut.topics.Main',
+            'Class-Path': configurations.runtimeClasspath.files.collect { 'lib/' + it.name }.sort().join(' '))
+    }
+}
+
+tasks.register('dist', Sync) {
+    dependsOn jar
+    from jar
+    from('lib') { into 'lib' }
+    into layout.buildDirectory.dir('distribution')
+}
+
+javadoc {
+    options.encoding = 'UTF-8'
+    options.charSet = 'UTF-8'
+    options.memberLevel = JavadocMemberLevel.PRIVATE
+}

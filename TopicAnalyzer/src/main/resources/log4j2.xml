@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="ERROR">
+  <Appenders>
+    <Console name="Console" target="SYSTEM_ERR"><PatternLayout pattern="%level %msg%n"/></Console>
+    <RollingFile name="File" fileName="logs/analyzer.log" filePattern="logs/analyzer-%i.log.gz">
+      <PatternLayout pattern="%d{ISO8601} %level %msg%n"/>
+      <Policies><SizeBasedTriggeringPolicy size="512 KB"/></Policies>
+      <DefaultRolloverStrategy max="3"/>
+    </RollingFile>
+  </Appenders>
+  <Loggers><Root level="info"><AppenderRef ref="Console"/><AppenderRef ref="File"/></Root></Loggers>
+</Configuration>
